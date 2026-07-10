@@ -1,0 +1,12 @@
+# Ignore internal local Terraform plugin folders
+.terraform/
+
+# Ignore local lock files
+.terraform.lock.hcl
+
+# CRITICAL SECURITY STEP: Ignore state files containing secrets/metadata
+*.tfstate
+*.tfstate.backup
+
+# Ignore locally generated zip archives
+*.zip
