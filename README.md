@@ -1,4 +1,4 @@
-# 🛡️ Project Techhausen: Automated Cloud Incident Response Sandbox
+# 🛡️ Project: Automated Cloud Incident Response Sandbox
 
 [![Terraform](https://img.shields.io/badge/Infrastructure_as_Code-Terraform-7B42BC?logo=terraform)](https://www.terraform.io/)
 [![Python](https://img.shields.io/badge/Language-Python_3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -7,7 +7,7 @@
 An automated incident response pipeline engineered to intercept, analyze, and instantly neutralize brute-force network threats. This architecture acts as a functional cloud security sandbox—combining wide-open infrastructure bait with a serverless containment script that snaps shut in milliseconds. Very safe. Very secure. **Very Nice, Very Evil.**
 
 <p align="center">
-  <img src="https://media.tenor.com/7tA38gG-VpMAAAAC/danhausen-aew.gif" alt="Danhausen Very Nice Very Evil" width="300"/>
+  <img src="https://tenor.com/view/danhausen-aew-all-elite-wrestling-gif-26256125.gif" alt="Danhausen Very Nice Very Evil" width="300"/>
 </p>
 
 ---
